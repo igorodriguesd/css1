@@ -1,0 +1,44 @@
+/*Tecnologia */
+.tecnologia {
+    background-color: #141111;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.tecnologia h2 {
+    color: #0c0000;
+    margin-bottom: 10px;
+}
+.tecnologia p {
+    fonte-size: 16px;
+}
+
+/*Esportes */
+.esportes {
+    background-color: #08ec4c;
+    margin: 10px;
+    padding: 20px;
+
+}
+.esportes h2 {
+    color: #0a0909;
+    text-align: center;
+}
+.esportes p {
+    font-size: 16px;
+    text-align: justify;
+}
+/* Negocios */
+.negocios {
+    background-color: SSb8181;
+    margin: 10px;
+    padding: 20px;
+}
+.negocios h2 {
+    background-color: #fc0505;
+    text-align: center;
+}
+.negocios p {
+    font-size: 16px;
+    text-align: justify;
+}
