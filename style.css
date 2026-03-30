@@ -1,3 +1,10 @@
+/*TEXTO */
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ec0606e7;
+    margin: 0;
+    padding: 20px;
+}
 /*Tecnologia */
 .tecnologia {
     background-color: #141111;
